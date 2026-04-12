@@ -1,4 +1,4 @@
-# Challenge 11.3 - Secure Astronaut Information
+# 11-3 Secure Astronaut Information
 
 The hackers from Agrabah are back and they've been accessing employee information that we've got stored in text files. We want to change things up and store our employee information in a binary file. It's not perfect, but it is at least a step in the right direction.
 

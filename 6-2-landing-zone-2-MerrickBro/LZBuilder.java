@@ -1,4 +1,5 @@
 @SuppressWarnings("unused")
+
 // Define your class
 public class LZBuilder {
     // Create your fields

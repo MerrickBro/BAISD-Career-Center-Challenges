@@ -6,9 +6,9 @@ public class Spacecraft {
     private double fuelCapacity;
     private double currentFuel;
 
-    // Constructor: Accpets name and fuel capacity parameters
+    // Constructor: Accepts name and fuel capacity parameters
     public Spacecraft(String n, double fC, double cF) {
-    // Assigns values for name, fuelCapaicity, and currentFuel
+    // Assigns values for name, fuelCapacity, and currentFuel
     this.name = n;
     this.fuelCapacity = fC;
     this.currentFuel = cF;
@@ -18,7 +18,7 @@ public class Spacecraft {
         this.fuelCapacity = fC;
         this.currentFuel = cF;  
     }
-    // String returning method named refuel that accepts a fuel ammount.
+    // String returning method named refuel that accepts a fuel amount.
     public String refuel(double f) {
         if (f > this.fuelCapacity) { // If fuel amount is invalid return:
             // "Cannot refuel beyond the spacecraft's fuel capacity."
@@ -43,7 +43,7 @@ public class Spacecraft {
         }
     }
 
-    // Double returning method named getFuelLevel that has no paramters.
+    // Double returning method named getFuelLevel that has no parameters.
     public double getFuelLevel() {
         return this.currentFuel;
     }

@@ -1,4 +1,6 @@
 import java.util.Scanner;
+@SuppressWarnings("ConvertToTryWithResources")
+
 public class FuelMixer {
     public static void main(String[] args) {
         // Named constant (hint: final) for the

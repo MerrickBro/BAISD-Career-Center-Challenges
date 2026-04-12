@@ -2,6 +2,7 @@ import java.util.Scanner;
 @SuppressWarnings("ConvertToTryWithResources")
 
 public class SpaceCraft {
+
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
@@ -32,14 +33,14 @@ public class SpaceCraft {
             System.out.print("\nEnter your choice: ");
             choice = scanner.nextInt();
             switch (choice) {
-                case 1:
+                case 1 -> {
                     System.out.print("Enter the number of crew members to board: ");
                     int crewCount = scanner.nextInt();
 // Everything between this line and the previous comment are provided and correct.
 // ^^^^^^^^^^*^^^^^^^^^^ //
 
-                    // Use the boardCrew method from SpaceCraftBuilder for the craft object to check whether
-                    // or not there is enough space on the craft.
+// Use the boardCrew method from SpaceCraftBuilder for the craft object to check whether
+// or not there is enough space on the craft.
                     if (craft.boardingCheck(crewCount) == true) { // Part of this line is missing.
 
                         // If there is, display, "Crew boarded successfully. Current crew count: " followed
@@ -51,44 +52,38 @@ public class SpaceCraft {
                         // Otherwise display, "Boarding failed. Insufficient capacity. Current crew count: "
                         // followed by the getCurrentCrew method for your craft object.
                         System.out.println("Boarding failed. Insufficient capacity. Current crew count: " + craft.getCurrentCrew());
-                    
+
 // vvvvvvvvvvxvvvvvvvvvv //
 // Everything between this line and the next comment are provided and correct.
                     }
-                    break;
-                case 2:
+                }
+                case 2 -> {
                     System.out.print("Enter the amount of fuel to refuel (in liters): ");
                     double fuelAmount = scanner.nextDouble();
 // Everything between this line and the previous comment are provided and correct.
 // ^^^^^^^^^^*^^^^^^^^^^ //
-
-                    // Use the refuel method from SpaceCraftBuilder for your craft object to add fuelAmount.
-                    craft.refuelProccess(fuelAmount);
-
+// Use the refuel method from SpaceCraftBuilder for your craft object to add fuelAmount.
+                    craft.refuelProcess(fuelAmount);
                     // Display, "Spacecraft refueled. Current fuel level: " + [currentFuel] + " liters" where
                     // [currentFuel] is replaced by using the getCurrentFuel method for the craft object.
                     System.out.println("Spacecraft refueled. Current fuel level: " + craft.getCurrentFuel() + " liters");
-
 // vvvvvvvvvvxvvvvvvvvvv //
 // Everything between this line and the next comment are provided and correct.
-                    break;
-                case 3:
+                }
+                case 3 -> {
                     scanner.nextLine(); // Consume the newline character
                     System.out.print("Enter the destination: ");
                     String destination = scanner.nextLine();
 // Everything between this line and the previous comment are provided and correct.
 // ^^^^^^^^^^*^^^^^^^^^^ //
-
                     // Use the launch method for your craft object and pass through the destination.
-                    craft.launchingProccess(destination);
-
+                    craft.launchingProcess(destination);
 // vvvvvvvvvvxvvvvvvvvvv //
 // Everything below this line is provided and correct.
-                    break;
-                case 4:
+                }
+                case 4 ->
                     System.out.println("Goodbye!");
-                    break;
-                default:
+                default ->
                     System.out.println("Invalid choice. Please try again.");
             }
 

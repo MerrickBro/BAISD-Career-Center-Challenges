@@ -1,4 +1,5 @@
 import java.util.Scanner;
+@SuppressWarnings("ConvertToTryWithResources")
 
 public class RocketSpeed {
 
@@ -6,9 +7,9 @@ public class RocketSpeed {
         // Variables for current speed, total speed, max seconds, and current seconds.
         // Get the maximum number of seconds.
         int maxSeconds = 0;
-        int seconds = 0;
-        double currentSpeed = 0;
-        double finalSpeed = 0;
+        int seconds;
+        double currentSpeed;
+        double finalSpeed;
         int m_km = 1000;
         
         // Validate the input.

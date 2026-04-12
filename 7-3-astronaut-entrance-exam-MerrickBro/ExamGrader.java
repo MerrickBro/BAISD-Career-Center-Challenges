@@ -32,11 +32,7 @@ public class ExamGrader {
      @return true if the applicant passed, false otherwise.
      */
     public boolean passed() {
-        if (totalCorrect() > 15) {
-            return true;
-        } else {
-            return false;
-        }    
+        return totalCorrect() > 15;    
     }
 
     /*

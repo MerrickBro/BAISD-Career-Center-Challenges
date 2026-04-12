@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 import java.util.Scanner;
+@SuppressWarnings("ConvertToTryWithResources")
 
 public class ExamPanel {
     public static void main(String[] args) {

@@ -37,25 +37,20 @@ public class CargoManager {
 
             // Based on the user's input, do the following:
             switch (choice) {
-                case 1:
+                case 1 -> {
                     // Use calculateShippingCost for cargo to get the shippingCost as a double.
                     double shippingCost = cargo.calculateShippingCost();
                     // Display "Shipping Cost: $ [shippingCost]"
                     System.out.printf("Shipping Cost: $%,.2f\n", shippingCost);
-                    break;
+                }
 
-                case 2:
-                    // Use the details method for cargo to display the cargo's details.
+                case 2 -> // Use the details method for cargo to display the cargo's details.
                     System.out.println(cargo.details());
-                    break;
 
-                case 3:
-                    // Display "Thank you for using the Cargo Management System!"
+                case 3 -> // Display "Thank you for using the Cargo Management System!"
                     System.out.println("Thank you for using the Cargo Management System!");
-                    break;
 
-                default:
-                    // Display "Invalid choice. Please try again."
+                default -> // Display "Invalid choice. Please try again."
                     System.out.println("Invalid choice. Please try again.");
             }
         } while (choice != 3);

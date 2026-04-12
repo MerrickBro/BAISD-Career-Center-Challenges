@@ -1,4 +1,4 @@
-# Ground Control Interaction
+# 11-1 Ground Control Interaction
 
 Alright, we have to admit, we've been having some problems lately. We've been using a string with two cups attached to communicate with our astronauts. Turns out that doesn't work anymore when in orbit and the spacecraft goes around the planet once every 90 minutes. We need a new way to communicate with our astronauts.
 

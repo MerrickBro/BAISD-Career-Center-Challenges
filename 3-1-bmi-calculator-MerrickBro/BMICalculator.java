@@ -1,8 +1,10 @@
 import java.util.Scanner;
+@SuppressWarnings("ConvertToTryWithResources")
+
 public class BMICalculator {
     public static void main(String[] args) {
         // Variables
-        double bmi = 20;
+        double bmi;
         int height;
         int weight;
         // Create a Scanner object for keyboard input.

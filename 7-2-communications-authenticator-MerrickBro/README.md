@@ -1,4 +1,4 @@
-# Communications Security System
+# 7-2 Communications Authenticator
 
 We have been having an issue with our communications from ground control to the astronauts being intercepted by our competitors and spies from Agrabah trying to use our technology to make their flying carpets go orbital. To ensure secure communication, we need your help completing the security authentication system.
 

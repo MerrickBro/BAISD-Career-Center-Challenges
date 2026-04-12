@@ -1,5 +1,5 @@
-
 // Bruh I forgot to push from my CC laptop..
+
 import java.util.Scanner;
 
 @SuppressWarnings("ConvertToTryWithResources")
@@ -85,27 +85,20 @@ public class MissionControl {
         int astronautIndex = 0;
 
         // Use a loop to step through each spacecraft in the spacecraft array.
-        for (int i = 0; i < spacecrafts.length; i++) {
-
+        for (Spacecraft spacecraft : spacecrafts) {
             // Display: "Assigning to [spacecraft name]:"
-            System.out.println("\nAssigning to " + spacecrafts[i].getName() + ":");
-
+            System.out.println("\nAssigning to " + spacecraft.getName() + ":");
             // Use a loop to independently step through the astronauts in the astronaut
             // array.
             while (astronautIndex < astronauts.length) {
-
                 // If an astronaut can be assigned to this craft.
-                if (spacecrafts[i].currentCrewCount < spacecrafts[i].getCapacity()) {
-
+                if (spacecraft.currentCrewCount < spacecraft.getCapacity()) {
                     // Display: "- [astronaut name] assigned to [spacecraft name]"
                     System.out.println("- " + astronauts[astronautIndex].getFullName()
-                            + " assigned to " + spacecrafts[i].getName());
-
-                    spacecrafts[i].assignAstronauts(astronauts[astronautIndex]);
-
+                            + " assigned to " + spacecraft.getName());
+                    spacecraft.assignAstronauts(astronauts[astronautIndex]);
                     // Add one to the astronaut index.
                     astronautIndex++;
-
                 } else {
                     // Otherwise.
                     // Display: "This craft is full. Moving on."
@@ -122,17 +115,13 @@ public class MissionControl {
         System.out.println("\nAssigned Crew Members:");
 
         // Use a loop to step through each spacecraft in the spacecraft array.
-        for (int i = 0; i < spacecrafts.length; i++) {
-
+        for (Spacecraft spacecraft : spacecrafts) {
             // Display: "[spacecraft name]:"
-            System.out.println(spacecrafts[i].getName() + ":");
-
+            System.out.println(spacecraft.getName() + ":");
             // Use a loop based on the capacity of the current spacecraft.
-            for (int j = 0; j < spacecrafts[i].getCapacity(); j++) {
-
+            for (int j = 0; j < spacecraft.getCapacity(); j++) {
                 // Create a new astronaut object based on the current assigned astronaut.
-                Astronaut a = spacecrafts[i].getAssignedAstronauts()[j];
-
+                Astronaut a = spacecraft.getAssignedAstronauts()[j];
                 // If the astronaut is not null:
                 if (a != null) {
 
@@ -142,7 +131,7 @@ public class MissionControl {
                     // Display: " Skills: [skill 1], [skill 2], [skill 3]"
                     System.out.print("  Skills: ");
 
-                    String[] skillList = a.getSkills();
+                    String[] skillList = a.getSkillSet();
                     for (int k = 0; k < skillList.length; k++) {
                         System.out.print(skillList[k]);
                         if (k < skillList.length - 1) {
@@ -152,7 +141,6 @@ public class MissionControl {
                     System.out.println();
                 }
             }
-
             // Make a gap line.
             System.out.println();
         }
@@ -174,10 +162,9 @@ public class MissionControl {
         Astronaut[] assigned = sc.getAssignedAstronauts();
 
         // Use a for loop to step through all of the assigned astronauts.
-        for (int i = 0; i < assigned.length; i++) {
-
+        for (Astronaut assigned1 : assigned) {
             // If one of the elements in the assigned astronauts array is null
-            if (assigned[i] == null) {
+            if (assigned1 == null) {
                 // Return true
                 return true;
             }

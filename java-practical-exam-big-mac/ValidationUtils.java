@@ -27,7 +27,7 @@ public class ValidationUtils {
         return digits;
     }
 
-    // Format a 10-digit number into (XXX) XXX-XXXX
+    // Format a 10-digit number into (###) ###-####
     static String formatPhone(String digits) {
 
         // Prevent crashes from null DB values

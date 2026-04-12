@@ -1,4 +1,4 @@
-# Landing Zone Builder Application
+# 6-2 Landing Zone
 
 OSHA has brought it to our attention that landing zones should be circles, not rectangles. As such, you are tasked with building a circle-based landing zone application.
 

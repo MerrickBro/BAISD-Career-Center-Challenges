@@ -1,3 +1,5 @@
+# 3-4 Astronaut Scoring
+
 We need to figure out who is going to captain the ship and the best way to do that is through scoring. We have figured out the scoring system, but we want to have software that ranks the astronauts once we put their scores in.
 
 Please create a program that asks for the names of three astronauts and their score out of 100 on the astronaut exam. The program should display the names of the three astronauts ranked from highest to lowest.

@@ -30,13 +30,13 @@ public class SpaceCraftBuilder {
     }
 
     // Create a method to refuel the spacecraft named refuel that takes an amount of fuel.
-    public void refuelProccess(double amount) {
+    public void refuelProcess(double amount) {
         // Set the value of currentFuel using this formula:
         currentFuel = Math.min(currentFuel + amount, fuelCapacity);
     }
 
     // Create a method to launch the spacecraft named launch that takes a destination.
-    public void launchingProccess(String dest) {
+    public void launchingProcess(String dest) {
         // Check if there are crew members on board and enough fuel for the journey
         if (this.currentCrew > 0 && this.currentFuel >= (this.fuelCapacity/2)) {
             // If there are, display, "Spacecraft '[craftName]' successfully launched to [destination]!"

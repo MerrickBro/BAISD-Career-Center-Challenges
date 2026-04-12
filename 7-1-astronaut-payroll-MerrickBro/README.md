@@ -1,10 +1,10 @@
-# Astronaut Payroll Management System
+# 7-1 Astronaut Payroll
 
 Believe it or not, "astronaut" is a job title. Just like any other job, our astronauts need to get paid. We need your help making a payroll application to ensure that they get paid. Weirdly, despite being in space for 24 hours a day, we only pay them hourly for the hours that they are actually "working."
 
 We need you to complete the class in `Payroll.java` as `Payroll` that uses the following arrays as fields:
 
-## Step 1: 
+## Step 1
 
 In the `Payroll` class, create the following:
 
@@ -19,10 +19,11 @@ The class should relate the data in each array through the subscripts. For examp
 
 In addition to the appropriate accessor and mutator methods, the class should have a method that accepts an astronaut's identification number as an argument and returns the gross pay for that astronaut.
 
-## Step 2:
+## Step 2
 
 Demonstrate the class in `AstronautAccounting.java` by prompting the user to input hours and pay rate for each astronaut. After entering the data, display each astronaut's ID and gross pay.
 
-## Input Validation:
+## Input Validation
+
 - Do not accept negative values for hours.
 - Do not accept pay rates lower than $15.00 per hour.

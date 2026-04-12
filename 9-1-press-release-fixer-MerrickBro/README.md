@@ -1,6 +1,8 @@
+# 9-1 Press Release Fixer
+
 Remember when we spent all that time making sure that we were recruiting the highest quality astronauts with multiple choice tests, and fitness tests, and g-force tests? Remember when we also spent a bunch of time doing engineering calculations, inventorying spacecraft, and launching missions?
 
-Turns out, there's more to running a space agency than just the space parts. We've been running a lot of missions lately and as a result, have been getting some attention from the news. We have an intern named Jerry that we assigned to media relations. They can spell, and their punctuation is pretty good, but they're from the texting generation, so for whatever reason, capital letters just aren't a thing for them. 
+Turns out, there's more to running a space agency than just the space parts. We've been running a lot of missions lately and as a result, have been getting some attention from the news. We have an intern named Jerry that we assigned to media relations. They can spell, and their punctuation is pretty good, but they're from the texting generation, so for whatever reason, capital letters just aren't a thing for them.
 
 We need you to write a program that takes what they write as a string and returns a copy of that string, but with appropriate capitalization. It's pretty straight forward. The first letter in the first sentence should always be capitalized, then the first letter of each new sentence should also be capitalized.
 

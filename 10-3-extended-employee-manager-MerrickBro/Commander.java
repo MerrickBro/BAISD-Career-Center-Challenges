@@ -3,7 +3,7 @@
  * which is a specialized type of astronaut, for the
  * Employee and Astronaut Classes programming challenge.
  */
-public class Commander extends Astronaut {
+class Commander extends Astronaut {
    // Create a String attribute for commandSpecialty
    String commandSpecialty;
 

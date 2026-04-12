@@ -1,4 +1,4 @@
-# Astronaut Information Storage Application
+# 6-1 Astronaut Information
 
 HR needs an application to store some personal information about our astronauts in case we need to get in touch with them.
 
@@ -6,7 +6,8 @@ HR needs an application to store some personal information about our astronauts 
 
 Design a class named `AstronautBuilder` that will hold the following personal data about our astronauts: name, age, address, and phone number. Write appropriate accessor and mutator methods to store and retrieve the information sent from `AstronautInfo` and from the automated test class.
 
-### Methods you need in AstronautBuilder to pass the tests:
+### Methods you need in AstronautBuilder to pass the tests
+
 - **setName** - Sets the name of the astronaut object.
 - **setAge** - Sets the age of the astronaut object.
 - **setAddress** - Sets the address of the astronaut object.

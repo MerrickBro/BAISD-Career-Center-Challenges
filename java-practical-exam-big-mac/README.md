@@ -335,5 +335,3 @@ Northline is satisfied with the v1 console deliverable, but is open to additiona
 - Multiple severity levels (Warning → Critical → Incident)
 
 ## That's all for the *README*
-
-d2tsdiBkdnZsanFwaHF3IGx2IGpybHFqIHdyIE5MT08gcGggZXV4ayBscCB6dWx3bHFqIGxxIHZoZnVodyBmcmdoIHZoaCBsaSBicnggZmRxIGdoZnJnaCB3a2x2fiBkcWcgYnJ4b28gamh3IGQgdWh6ZHVnfn5+

@@ -1,10 +1,13 @@
+# 5-3 Conversion Program
+
 We've been working on a project with the Europeans to do some mining on the moon. There's just one problem: they use the Metric system. We need a way to quickly convert between their measurements and our measurements.
 
 The program should ask the user to enter a distance in meters. Once the user has entered the distance the program should display the following menu of options for conversion:
->   1. Convert to kilometers
->   2. Convert to inches
->   3. Convert to feet
->   4. Quit the program
+>
+> 1. Convert to kilometers
+> 2. Convert to inches
+> 3. Convert to feet
+> 4. Quit the program
 
 The program should then convert the distance to kilometers, inches, or feet depending on the user's selection. Here are the specific requirements.
 
@@ -22,33 +25,34 @@ The program should then convert the distance to kilometers, inches, or feet depe
 - The program should continue to display the menu until the user enters 4 to quit the program using a loop.
 
 - If the user selects an invalid choice from the menu, the program should display an error message that reads:
-> Invalid selection. Enter your choice: 
+
+> Invalid selection. Enter your choice:
 
 Here is an example session with the program, using console input. The user's input is indicated as (1).
 
-
 > Enter a distance in meters: `[500]`
+>
 > 1. Convert to kilometers
 > 2. Convert to inches
 > 3. Convert to feet
 > 4. Quit the program
-> 
+>
 > Enter your choice: `[1]`
 > 500 meters is 0.5 kilometers.
-> 
+>
 > 1. Convert to kilometers
 > 2. Convert to inches
 > 3. Convert to feet
 > 4. Quit the program
-> 
+>
 > Enter your choice: `[3]`
 > 500 meters is 1640.5 feet
-> 
+>
 > 1. Convert to kilometers
 > 2. Convert to inches
 > 3. Convert to feet
 > 4. Quit the program
-> 
+>
 > Enter your choice: `[4]`
 > Thank you. Have a nice day!
 

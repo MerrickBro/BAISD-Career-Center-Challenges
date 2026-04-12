@@ -1,5 +1,6 @@
-import java.util.Scanner;
 import java.io.*;
+import java.util.Scanner;
+@SuppressWarnings("ConvertToTryWithResources")
 
 public class FileLetterCounter {
 

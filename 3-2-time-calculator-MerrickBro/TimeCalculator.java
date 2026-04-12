@@ -1,43 +1,45 @@
 import java.util.Scanner;
+@SuppressWarnings("ConvertToTryWithResources")
+
 public class TimeCalculator {
     public static void main(String[] args) {
         // Create ints for seconds, minutes, hours, and days. Initialize them all to 0.
-        int seconds = 0;
-        int minutes = 0;
-        int hours = 0;
-        int days = 0;
+        int seconds;
+        int minutes;
+        int hours;
+        int days;
         // Create a string for input.
-        String numinput;
+        String numInput;
         // Create a scanner.
         Scanner input = new Scanner(System.in);
         // Ask, "Enter the number of seconds for this burn."
         System.out.println("Enter the number of seconds for this burn. Or you may switch modes by typing: `min`,`hour`, or `day`");
-        // Read the user input to the variable "numinput".
-        numinput = input.nextLine();
+        // Read the user input to the variable "numInput".
+        numInput = input.nextLine();
         // I'm improvising, switching modes...
         // String mode variables
-        String minutemode = "min";
-        String hourmode = "hour";
-        String daymode = "day";
+        String minuteMode = "min";
+        String hourMode = "hour";
+        String dayMode = "day";
         // Calculating seconds depending on what mode is selected.
-        if (numinput.equals(minutemode)) {
+        if (numInput.equals(minuteMode)) {
             System.out.println("Enter the number of minutes.");
-            numinput = input.nextLine();
-            minutes = Integer.parseInt(numinput);
+            numInput = input.nextLine();
+            minutes = Integer.parseInt(numInput);
             seconds = minutes * 60;
-        } else if (numinput.equals(hourmode)) {
+        } else if (numInput.equals(hourMode)) {
             System.out.println("Enter the number of hours.");
-            numinput = input.nextLine();
-            hours = Integer.parseInt(numinput);
+            numInput = input.nextLine();
+            hours = Integer.parseInt(numInput);
             seconds = hours * 3600;
-        } else if (numinput.equals(daymode)) {
+        } else if (numInput.equals(dayMode)) {
             System.out.println("Enter the number of days.");
-            numinput = input.nextLine();
-            days = Integer.parseInt(numinput);
+            numInput = input.nextLine();
+            days = Integer.parseInt(numInput);
             seconds = days * 86400;
         } else {
             // Just parse input.
-            seconds = Integer.parseInt(numinput);
+            seconds = Integer.parseInt(numInput);
         }
         // Close keyboard input.
         input.close();

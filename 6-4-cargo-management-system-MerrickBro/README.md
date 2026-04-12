@@ -1,4 +1,4 @@
-# Cargo Management System
+# 6-4 Cargo Management System
 
 Our cargo transportation system is becoming a big money maker, but we need a tool to help prospective clients estimate their costs. We need you to write that software so that our customers can know what to expect before they actually try to ship something to prevent sticker shock. This program is broken into two classes represented by the two steps below.
 
@@ -6,15 +6,18 @@ Our cargo transportation system is becoming a big money maker, but we need a too
 
 The `SpaceCargo` class should have the following features:
 
-### Instance Variables:
+### Instance Variables
+
 - `cargoName`: A String representing the name of the cargo.
 - `cargoWeight`: A double representing the weight of the cargo in tons.
 - `cargoDestination`: A String representing the destination moon or planet for the cargo.
 
-### Constructor:
+### Constructor
+
 The class should have a constructor that takes three arguments: `name`, `weight`, and `destination`. It initializes the cargo with the provided details.
 
-### Methods:
+### Methods
+
 - **`calculateShippingCost()`**: A method that calculates the shipping cost for the cargo based on its weight and destination. Assume that the shipping cost per ton is $1,000 regardless of which moon or planet for now.
 
 - **`details()`**: Method to return a string representation of the cargo's details (e.g., `"Cargo Name: Food Supplies, Weight: 10.5 tons, Destination: Mars"`).
@@ -38,7 +41,8 @@ Design a program in the `CargoManager` class that interacts with the user to est
 
 ---
 
-## Notes:
+## Notes
+
 - Ensure to handle invalid inputs gracefully and provide appropriate error messages.
 - You may use loops to allow the user to perform multiple operations until they choose to exit the program.
 

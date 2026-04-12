@@ -1,4 +1,5 @@
 import java.util.Scanner;
+@SuppressWarnings("ConvertToTryWithResources")
 
 public class AstronautScoring {
 

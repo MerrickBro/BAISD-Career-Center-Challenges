@@ -1,3 +1,5 @@
+# 5-4 Current Speed Calculator
+
 Speedometers aren't really a thing in space. There are no wheels rolling on the ground to spin a wheel to tell you how fast you are going. Speed is calculated based on estimated movement. We need a way for astronauts to determine their current speed based on their rate of increase, how long they have to go until they are at the correct speed, and target speed. The formula to determine this is as follows:
 
 `currentSpeed = (targetSpeed)/(1 + rateOfIncrease)^numberOfMinutes`
@@ -6,8 +8,8 @@ Write a method named calcCurrentSpeed that performs this calculation. The method
 
 Things you need to pass the tests:
 
-> Input 1 - Enter target speed: 
-> Input 2 - Rate of speed increase per minute: 
-> Input 3 - Minutes until target speed achieved: 
+> Input 1 - Enter target speed:
+> Input 2 - Rate of speed increase per minute:
+> Input 3 - Minutes until target speed achieved:
 > Formula - `current = target / (1 + rate)^minutes)`
 > Output - Current speed: `[current]`(be sure to include 2 decimal places and commas)

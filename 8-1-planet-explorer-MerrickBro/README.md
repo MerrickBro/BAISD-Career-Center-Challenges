@@ -1,3 +1,5 @@
+# 8-1 Planet Explorer
+
 Exciting news! We've planned a new mission called "Planet Explorer." The mission aims to send an advanced spacecraft named `AstroProbe` to explore several planets and gather invaluable data about our solar system.
 
 The `AstroProbe` is equipped with cutting-edge technology, including a highly sensitive sensor array and a sophisticated communication system to relay data back to Earth. The success of the mission depends on the accuracy and reliability of these systems.
@@ -8,19 +10,24 @@ To leverage this new technology for the Planet Explorer mission, the craft team 
 
 To ensure the seamless integration of the alien technology, we need your assistance in creating a Java program with two classes: `SpaceMission` and `MissionCloner`.
 
-# Step 1 - SpaceMission Class
+## Step 1 - SpaceMission Class
+
 The `SpaceMission` class should have the following attributes:
+
 - `missionName:` A String representing the name of the space mission.
 - `spacecraftModel:` A String representing the model of the spacecraft.
 - `sensorArray:` A boolean value indicating the presence of an advanced sensor array.
 - `communicationSystem:` A boolean value indicating the presence of an enhanced communication system.
 
 The `SpaceMission` class should also have the following methods:
+
 - A parameterized constructor that takes in the mission name, spacecraft model, and two boolean values representing the presence of the sensor array and communication system.
 - A copy constructor that accepts a reference to another `SpaceMission` object and creates a copy of it.
 
-# Step 2 - MissionCloner Class
+## Step 2 - MissionCloner Class
+
 The `MissionCloner` class should contain the main method, serving as the entry point to the program. Inside the main method, you need to:
+
 - Create a `SpaceMission` object named `astroProbeMission` with the mission name "Planet Explorer," spacecraft model "AstroProbe," an advanced sensor array (true), and an enhanced communication system (true).
 - Create another `SpaceMission` object named `cosmicVoyagerMission` as a copy of the `astroProbeMission` space mission using the copy constructor.
 - Display the details of both space missions, including the mission name, spacecraft model, presence of the sensor array, and presence of the enhanced communication system.

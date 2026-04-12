@@ -8,7 +8,7 @@ public class PressRelease{
      is capitalized.
      */
     
-    // This is the first challenge where you will receive no additonal guidance.  
+    // This is the first challenge where you will receive no additional guidance.  
     // --== Yeah, this is difficult now, I'm not searching as much though. ==--
     // Searched with GPT -= https://chatgpt.com/share/68ef8f56-25fc-800c-a6d8-361ba2a51860 =-
     

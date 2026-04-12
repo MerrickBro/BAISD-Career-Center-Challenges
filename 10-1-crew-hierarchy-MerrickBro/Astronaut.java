@@ -1,4 +1,4 @@
-// Create an Astronaut class.
+// Create an astronaut class.
 public class Astronaut {
    // Create a String attribute for name
    String name;

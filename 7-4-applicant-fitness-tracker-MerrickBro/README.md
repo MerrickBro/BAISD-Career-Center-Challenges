@@ -1,6 +1,6 @@
-# Applicant Physical Fitness Tracker
+# 7-4 Applicant Fitness Tracker
 
-Thank you for your help with that multiple choice test. Unfortunately, too many people passed. So now, we need a simple gauge of their physical fitness. 
+Thank you for your help with that multiple choice test. Unfortunately, too many people passed. So now, we need a simple gauge of their physical fitness.
 
 ## Task Overview
 
@@ -10,10 +10,10 @@ Your task is to build software that will eventually be used with all applicant i
 
 ## Requirements
 
-1. **File Input and Reading**: 
+1. **File Input and Reading**:
    - Create a method named `fileOpener` that accepts a filename to open and reads the data.
    - Each line in the file represents a day and contains an integer (number of steps taken).
-   
+
 2. **Calculate Steps**:
    - Create another method named `calculateSteps` that contains a loop to step through each day of the year.
    - Calculate the average number of steps taken for each month (January through December).
@@ -24,8 +24,8 @@ Your task is to build software that will eventually be used with all applicant i
 
 Average steps for January: 5246.10 Average steps for February: 4851.86 Average steps for March: 5777.61 Average steps for April: 5802.13 Average steps for May: 4711.55 Average steps for June: 4792.33 Average steps for July: 5638.23 Average steps for August: 5759.65 Average steps for September: 6114.57 Average steps for October: 5411.03 Average steps for November: 4268.80 Average steps for December: 5138.06
 
+1. **Hint**:
 
-4. **Hint**:
 - January has 31 days (so lines 1 through 31 are part of January).
 - February has 28 days (lines 32 through 60).
 - Follow this pattern for the rest of the months until you reach line 365.

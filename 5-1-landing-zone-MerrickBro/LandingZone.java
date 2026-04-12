@@ -1,8 +1,8 @@
 import java.util.Scanner;
+@SuppressWarnings("ConvertToTryWithResources")
 
 public class LandingZone {
 
-    @SuppressWarnings("ConvertToTryWithResources")
     public static void main(String[] args) {
         // Make your variables and scanner.
         Scanner input = new Scanner(System.in);

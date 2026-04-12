@@ -44,7 +44,7 @@ public class Astronaut {
     * Create a string array returning method named getSkills that returns
     * an array of skills assigned to this user.
     */
-   public String[] getSkills() {
+   public String[] getSkillSet() {
       return this.skills;
    }
 }
