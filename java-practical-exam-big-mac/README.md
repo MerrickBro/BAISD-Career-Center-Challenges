@@ -16,7 +16,6 @@ Login Defaults:
 ## Links
 
 - [Doc](https://docs.google.com/document/d/1yK4g0Cl6UbnnbeF6DQxckqqvDWXawCG3C-1L6iyOKBE/edit?usp=sharing)
-- [Trello](https://trello.com/invite/b/69a58cbbac56e0012ff98fc4/ATTIa798e375e6a51cb61b9d65b96f3d065d10D52D35/java-final-project)
 
 ## Requirements *formatted*
 
