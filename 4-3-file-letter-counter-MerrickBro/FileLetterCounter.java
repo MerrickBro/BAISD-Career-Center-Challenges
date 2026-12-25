@@ -34,7 +34,7 @@ public class FileLetterCounter {
             // Use a second loop to check each character.
             for(int j = 0; j < astronautName.length(); j++) {
                 // Check to see if the current letter matches the desired letter.
-                if (astronautName.charAt(j) == letter) {
+                if (Character.toUpperCase(astronautName.charAt(j)) == letter) {
                     // Add one to the counter if it does.
                     letterAmount++;
                 }
