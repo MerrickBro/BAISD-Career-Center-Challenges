@@ -48,7 +48,7 @@ public class RocketSpeed {
         if (a < 1) {
             // If it is not, tell the user to enter another number.
             System.out.println("The number of seconds must be at least 1.");
-            secondsInput(a);
+            a = secondsInput(a);
         } else {
             // Otherwise, accept the input.
         }

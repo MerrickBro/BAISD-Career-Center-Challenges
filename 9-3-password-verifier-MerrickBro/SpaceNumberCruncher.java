@@ -22,7 +22,7 @@ static double[] convertToDoubleArray(String data) {
          switch (data.charAt(j)) {
             case ' ' -> {}
             case ',' -> {
-               currentDouble = Double.parseDouble(currentNum);
+               currentDouble = parseValue(currentNum);
                convertedArray[selectedNum] = currentDouble;
                // System.out.println(Arrays.toString(convertedArray));
                // System.out.println(currentNum);
@@ -34,9 +34,18 @@ static double[] convertToDoubleArray(String data) {
             default -> currentNum = currentNum + data.charAt(j);
          }
    }
-   convertedArray[selectedNum] = currentDouble;
+   convertedArray[selectedNum] = parseValue(currentNum);
    // System.out.println(Arrays.toString(convertedArray));
    return convertedArray;
+}
+
+// Invalid values count as 0.0.
+static double parseValue(String num) {
+   try {
+      return Double.parseDouble(num);
+   } catch (NumberFormatException e) {
+      return 0.0;
+   }
 }
 
 /* The static double returning array calculateAverage should accept a double 

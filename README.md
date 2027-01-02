@@ -826,7 +826,7 @@ As the scientists at USI work diligently to unlock the secrets of the universe u
 
 Crazy story, we won a contract with the UN to acquire some of the land on the moon. That's right, this problem has nothing to do with actually landing on the moon, we just get some of it. Problem is, some of the land on the moon is already claimed, and our claims have to total the same amount as the other contractors get meaning we have to do some calculations to find new pieces of land that we can claim for ourselves based on what has already been claimed.
 
-![LandTractUML](LandTractUML.jpg)
+![LandTractUML](8-2-moon-land-MerrickBro/LandTractUML.jpg)
 
 ## Step 1
 

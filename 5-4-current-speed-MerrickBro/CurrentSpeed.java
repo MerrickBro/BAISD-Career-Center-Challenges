@@ -7,7 +7,7 @@ public class CurrentSpeed {
     // Create a static method named currentSpeed that accepts target, rate, and minutes that returns the current speed as a double.
     public static double currentSpeed(int target, int rate, int minutes) {
         // Calculate and return the current speed.
-        return (target) / (1 + rate) ^ minutes;
+        return target / Math.pow(1 + rate / 100.0, minutes);
     }
 
     public static void main(String[] args) {

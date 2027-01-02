@@ -22,7 +22,7 @@ public class SpaceCraftBuilder {
     public boolean boardingCheck(int cCount) {
         // Check if there is enough capacity to board the crew members.
         if ((this.currentCrew + cCount) <= crewCapacity) { // Add the members and return true if there is enough space,
-        this.currentCrew =+ cCount;
+        this.currentCrew += cCount;
         return true;
         } else { // or do nothing and return false if there isn't.
         return false;
